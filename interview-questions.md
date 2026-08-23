@@ -24,7 +24,7 @@ Intern/Entry level interviews aren't as difficult interviews compared to securit
 * Explain MITM attack and how to prevent it?
 * Explain DDOS attack and how to prevent it?
 * Can you describe a standard cyber security incident response process? (USE NIST IR process and give some details about what happens at each stage).
-* * What is the importance of DNS monitoring? What are DNS attack methods? (Straight forward question. Intermediate networking knowledge. The interviewer is gauging your overall knowledge of DNS and how it can be exploited)
+* What is the importance of DNS monitoring? What are DNS attack methods? (Straight forward question. Intermediate networking knowledge. The interviewer is gauging your overall knowledge of DNS and how it can be exploited)
 * Explain what subnetting is and why it's important?
 * Explain NAT and why it's Important?
 * What are some common Cyber Attacks?
