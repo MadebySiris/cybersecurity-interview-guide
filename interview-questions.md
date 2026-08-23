@@ -24,6 +24,7 @@ Intern/Entry level interviews aren't as difficult interviews compared to securit
 * Explain MITM attack and how to prevent it?
 * Explain DDOS attack and how to prevent it?
 * Can you describe a standard cyber security incident response process? (USE NIST IR process and give some details about what happens at each stage).
+* * What is the importance of DNS monitoring? What are DNS attack methods? (Straight forward question. Intermediate networking knowledge. The interviewer is gauging your overall knowledge of DNS and how it can be exploited)
 * Explain what subnetting is and why it's important?
 * Explain NAT and why it's Important?
 * What are some common Cyber Attacks?
@@ -57,7 +58,6 @@ Intern/Entry level interviews aren't as difficult interviews compared to securit
 
 ## Network Security Interview Questions
 * Which is more secure HTTPS, SSL, or TLS. (This is a trick question. Requires basic networking knowledge. Hint: What does HTTPS use to encrypt data?)
-* What is the importance of DNS monitoring? What are DNS attack methods? (Straight forward question. Intermediate networking knowledge. The interviewer is gauging your overall knowledge of DNS and how it can be exploited)
 
 ## Application Security
 When interviewing for cybersecurity positions, there won't be many application security questions unless you're applying for cloud, appsec, etc type roles. You still need to understand the fundamental concept of application security, although.
