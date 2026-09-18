@@ -31,6 +31,8 @@ Intern/Entry level interviews aren't as difficult interviews compared to securit
 * Go Over the pyramid of pain from top to bottom and explain how blue teams use it in conjugation with mitre att&ck to make attackers objectives harder?
 
 ## Scenario Based Questions
+* An employee reports clicking a phishing link. Walk me through what you'd do."
+* "You see repeated failed logins followed by a successful login. What would you investigate?"
 * You receive an alert for an incident, how would you investigate it? (There's no right or wrong answer to this situation. This is a vague question, in which you have to ask questions to gather information before deciding how you're going to answer the question. Having experience conduction investigations will help you with this, but not having experience isn't the end of the world. Think out loud of your solutions so that they can hear your thought process. Hearing your thought process is extremely important.)
 * A user reports that their computer is running slow and acting abnormal. You investigate it and notice that the computer has been making requests to an unknown IP address, what do you? (This question gauges your knowledge on attack methods and networking. Hint: DNS requests is  🔑 )
 *  How would you triage(analyze) an unusual authentication alert in the environment?
