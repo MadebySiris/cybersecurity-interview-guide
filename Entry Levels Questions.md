@@ -1,4 +1,4 @@
-## Intern/Entry Level Interview Questions
+## Security Plus Interview Questions
 Intern/Entry level interviews aren't as difficult interviews compared to security engineers and tier 2/3 security analyst interviews. During these interviews, the hiring manager is looking to see if you understand basic network and security fundamentals. Questions asked in these interviews are typically straightforward with few scenario-based questions. During this stage in your career, it's extremely important that you showcase your willingness to learn. You will accomplish this by talking about how you are keeping up with cyber security news, home labs you have built(don't worry, I'll create a repository for home labs as well), and how you are contributing to the security community (this is a major bonus).
 * Tell me about yourself. (This question is not meant for you to give your life story. This question is meant for you to give an overview of your career  geared towards cybersecurity, your educational background, why you chose cybersecurity, your passion for cybersecurity, etc.)
 * What steps would you take you secure a server? (This question is asked to see if you have a basic understanding of how to secure a server. This does not mean you will be administering servers, but it lets the interviewer know that you understand basic fundamentals of system hardening.)
@@ -30,5 +30,24 @@ Intern/Entry level interviews aren't as difficult interviews compared to securit
 * What are some common Cyber Attacks?
 * Go Over the pyramid of pain from top to bottom and explain how blue teams use it in conjugation with mitre att&ck to make attackers objectives harder?
 * Which is more secure HTTPS, SSL, or TLS. (This is a trick question. Requires basic networking knowledge. Hint: What does HTTPS use to encrypt data?)
+
+## Foundational Technical Questions
+- How do you explain the importance of the lock on your browser to someone who isn't as technical?
+- Why is security important on the internet, and what are two measures to mitigate security risks?
+- What is a security policy versus a security control?
+- Why is documentation important in cybersecurity?
+- How would you verify that a security control is working?
+- What is FTP?
+- What is a file hash?
+- What information does Sysmon collect?
+- What is PowerShell, and why do attackers use it?
+- What is C2 communication, and how do attackers use it?
+- What information does CloudTrail capture?
+- What is IAM, and how can an attacker leverage it to maintain access?
+
+## AI Security Questions
+- How does AI introduce security risks or expand the attack surface?
+- How do you ensure an AI-generated security recommendation is correct?
+- Would you use AI to analyze company logs or sensitive data?
 
 
